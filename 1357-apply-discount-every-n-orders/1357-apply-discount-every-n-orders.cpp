@@ -3,9 +3,11 @@ public:
     int n,discount;
     int customer_count = 0;
     int price[201]={};
+    double multiplier;
     Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {
         this->n = n;
         this->discount = discount;
+        multiplier = (100-discount)/100.0;
         for(int i=0; i<products.size(); i++) {
             price[products[i]]=prices[i];
         }
@@ -17,8 +19,9 @@ public:
         for(int i=0;i<product.size();i++) {
             bill+=price[product[i]]*amount[i];
         }
+        
         if(customer_count%n==0) { // replace customer_count%n==0 , customer_count = 0;
-            bill = bill*((100-discount)/100.0);
+            bill = bill*multiplier;
         }
         return bill;
     }
