@@ -10,6 +10,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1254-number-of-closed-islands](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
@@ -125,6 +126,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -205,6 +207,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1201-ugly-number-iii) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1352-product-of-the-last-k-numbers](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
