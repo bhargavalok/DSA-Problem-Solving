@@ -10,6 +10,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 | [0416-partition-equal-subset-sum](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1254-number-of-closed-islands](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1254-number-of-closed-islands) |
@@ -161,6 +162,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -318,6 +320,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0977-squares-of-a-sorted-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/3884-first-matching-character-from-both-ends) |
