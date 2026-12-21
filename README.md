@@ -6,6 +6,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 ## Array
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0416-partition-equal-subset-sum](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -150,6 +151,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1201-ugly-number-iii](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -315,6 +317,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/3884-first-matching-character-from-both-ends) |
