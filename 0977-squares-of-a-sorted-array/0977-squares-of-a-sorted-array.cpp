@@ -1,15 +1,19 @@
 class Solution {
 public:
     vector<int> sortedSquares(vector<int>& nums) {
-        priority_queue<int,vector<int>,greater<int>>pq;
-        vector<int>ans;
-        for(int i=0; i<nums.size(); i++) {
-            pq.push(nums[i]*nums[i]);
-        }
-        while(!pq.empty()) {
-            ans.push_back(pq.top());
-            pq.pop();
-        }
-        return ans;
+        int n = nums.size();
+        for(int i=0; i<n;i++) {
+            nums[i]=nums[i]*nums[i];
+            }
+            for(int i=0; i<n; i++) {
+                int minIndex = i;
+                for(int j=i+1; j<n; j++) {
+                    if(nums[minIndex]>nums[j]) {
+                        minIndex = j;
+                    }
+                }
+                swap(nums[i],nums[minIndex]);
+            }
+            return nums;
     }
 };
