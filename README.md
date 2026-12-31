@@ -6,6 +6,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0416-partition-equal-subset-sum](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -319,6 +320,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
