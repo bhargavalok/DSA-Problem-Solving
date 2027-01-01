@@ -83,6 +83,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 | [0020-valid-parentheses](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0032-longest-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0125-valid-palindrome) |
 | [0301-remove-invalid-parentheses](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0301-remove-invalid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0856-score-of-parentheses) |
@@ -321,6 +322,7 @@ A collection of my Data Structures and Algorithms solutions, documenting consist
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0125-valid-palindrome](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bhargavalok/DSA-Problem-Solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
